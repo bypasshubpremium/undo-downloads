@@ -1,0 +1,24 @@
+{
+  "name": "undo-downloads",
+  "version": "1.0.0",
+  "description": "Sorts a messy Downloads folder by file type and can put everything back.",
+  "type": "module",
+  "bin": {
+    "undo-downloads": "bin/undo-downloads.js"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bypasshubpremium/undo-downloads.git"
+  },
+  "license": "MIT"
+}
